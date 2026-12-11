@@ -48,7 +48,7 @@ try {
     }
 
     $metadata = $nuspec.package.metadata
-    if ($metadata.id -ne 'DevDad.Hangfire.Oracle' -or $metadata.version -ne '1.0.4') {
+    if ($metadata.id -ne 'DevDad.Hangfire.Oracle' -or $metadata.version -ne '1.0.5') {
         throw "Unexpected package identity '$($metadata.id)' version '$($metadata.version)'."
     }
 

@@ -2,6 +2,16 @@
 
 All notable changes are documented here. The project follows Semantic Versioning.
 
+## [1.0.5] - 2026-12-11
+
+### Changed
+
+- Updated Dapper to 2.1.100 and the test coverage extension to 18.12.0.
+
+### Security
+
+- Pinned System.Text.Json and Microsoft.Bcl.Cryptography to 10.0.16 to resolve GHSA-jhxf-6qff-p2jg in transitive dependencies.
+
 ## [1.0.4] - 2026-08-27
 
 ### Fixed
@@ -29,4 +39,5 @@ All notable changes are documented here. The project follows Semantic Versioning
 - Target frameworks remain `net8.0` and `net10.0`.
 - Public API compatibility is validated against package 1.0.3.
 
+[1.0.5]: https://github.com/wouternijenhuis/Hangfire.Storage.Oracle/releases/tag/v1.0.5
 [1.0.4]: https://github.com/wouternijenhuis/Hangfire.Storage.Oracle/releases/tag/v1.0.4

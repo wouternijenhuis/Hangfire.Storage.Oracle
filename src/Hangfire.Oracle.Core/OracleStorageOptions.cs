@@ -356,7 +356,7 @@ public class OracleStorageOptions
             throw new ArgumentOutOfRangeException(
                 nameof(MinimumDatabaseVersion),
                 MinimumDatabaseVersion,
-                "DevDad.Hangfire.Oracle 1.0.4 supports Oracle Database 19c and later.");
+                "DevDad.Hangfire.Oracle 1.0.5 supports Oracle Database 19c and later.");
         }
     }
 

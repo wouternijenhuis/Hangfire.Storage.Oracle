@@ -15,7 +15,7 @@
     <Title>Hangfire Oracle Storage Provider</Title>
     <Description>Hangfire storage provider implementation for Oracle Database using Oracle.ManagedDataAccess.Core and Dapper. Provides reliable job persistence with background processes for maintenance.</Description>
     <PackageTags>hangfire;oracle;storage;background-jobs;job-scheduling;dapper;distributed-lock;devdad</PackageTags>
-    <PackageValidationBaselineVersion>1.0.3</PackageValidationBaselineVersion>
+    <PackageValidationBaselineVersion>1.0.4</PackageValidationBaselineVersion>
     <EnablePackageValidation>true</EnablePackageValidation>
   </PropertyGroup>
 

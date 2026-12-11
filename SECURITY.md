@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Security fixes are provided for the latest stable 1.x release. Users should upgrade to 1.0.4.
+Security fixes are provided for the latest stable 1.x release. Users should upgrade to 1.0.5.
 
 ## Reporting a vulnerability
 

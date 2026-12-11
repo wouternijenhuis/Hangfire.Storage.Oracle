@@ -20,7 +20,7 @@ foreach ($framework in @('net8.0', 'net10.0')) {
     [xml] $projectXml = Get-Content -Raw -LiteralPath $project.FullName
     $projectXml.Project.PropertyGroup.TargetFramework = $framework
     $projectXml.Save($project.FullName)
-    dotnet add $project.FullName package DevDad.Hangfire.Oracle --version 1.0.4 --no-restore
+    dotnet add $project.FullName package DevDad.Hangfire.Oracle --version 1.0.5 --no-restore
     if ($LASTEXITCODE -ne 0) { throw "Unable to add the package to the $framework smoke project." }
 
     $program = @'

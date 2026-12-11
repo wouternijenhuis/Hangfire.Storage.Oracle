@@ -2,16 +2,16 @@
 
 Releases are built from an annotated `vMAJOR.MINOR.PATCH` tag on `main`. The tag workflow repeats restore, build, both Oracle integration suites, coverage enforcement, packing, package validation, package inspection, and clean-consumer installation before publishing.
 
-## Prepare 1.0.4
+## Prepare 1.0.5
 
-1. Work through a pull request from `codex/release-1.0.4` to `main`.
+1. Work through a pull request from `codex/release-1.0.5` to `main`.
 2. Require all checks from `.github/workflows/ci.yml` to pass.
-3. Review package compatibility output against `DevDad.Hangfire.Oracle` 1.0.3 and inspect the generated `.nupkg` and `.snupkg` artifacts.
+3. Review package compatibility output against `DevDad.Hangfire.Oracle` 1.0.4 and inspect the generated `.nupkg` and `.snupkg` artifacts.
 4. Squash-merge the pull request.
-5. Pull the resulting `main` commit and create annotated tag `v1.0.4` on that exact commit.
+5. Pull the resulting `main` commit and create annotated tag `v1.0.5` on that exact commit.
 6. Push the tag once.
 
-The release workflow verifies that the tag and project package versions are identical. It publishes exactly one `.nupkg`; NuGet publishes its associated `.snupkg`. Publishing failures are fatal and duplicates are not ignored. The workflow then creates the GitHub release from `release-notes/1.0.4.md` and attaches both package files.
+The release workflow verifies that the tag and project package versions are identical. It publishes exactly one `.nupkg`; NuGet publishes its associated `.snupkg`. Publishing failures are fatal and duplicates are not ignored. The workflow then creates the GitHub release from `release-notes/1.0.5.md` and attaches both package files.
 
 ## Repository configuration
 
@@ -22,7 +22,7 @@ The release workflow verifies that the tag and project package versions are iden
 ## Verify after publication
 
 1. Confirm the GitHub release points to the tagged `main` commit and contains one `.nupkg` and one `.snupkg`.
-2. Confirm NuGet.org lists version 1.0.4 with the README, license, repository link, dependencies, and symbols.
+2. Confirm NuGet.org lists version 1.0.5 with the README, license, repository link, dependencies, and symbols.
 3. Download the package and verify Source Link resolves source files to the tagged commit.
 4. Install from NuGet.org into clean .NET 8 and .NET 10 projects and compile a call to `UseOracleStorage`.
 5. Record any publication incident in a GitHub issue; never reuse or move the published tag.
