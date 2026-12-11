@@ -48,7 +48,7 @@ try {
     }
 
     $metadata = $nuspec.package.metadata
-    if ($metadata.id -ne 'DevDad.Hangfire.Oracle' -or $metadata.version -ne '1.0.4') {
+    if ($metadata.id -ne 'DevDad.Hangfire.Oracle' -or $metadata.version -ne '1.0.5') {
         throw "Unexpected package identity '$($metadata.id)' version '$($metadata.version)'."
     }
 
@@ -61,14 +61,19 @@ try {
         throw 'Package repository URL or commit metadata is missing.'
     }
 
+    $centralVersions = @{}
+    foreach ($entry in ([xml](Get-Content (Join-Path $PSScriptRoot '..' 'Directory.Packages.props') -Raw)).Project.ItemGroup.PackageVersion) {
+        if ($entry) { $centralVersions[$entry.Include] = $entry.Version }
+    }
+
     $dependencyGroups = @($metadata.dependencies.group)
     foreach ($framework in @('net8.0', 'net10.0')) {
         $group = $dependencyGroups | Where-Object targetFramework -EQ $framework
         $dependencies = @($group.dependency)
         foreach ($expectedDependency in @(
-            @{ Id = 'Dapper'; Version = '2.1.89' },
-            @{ Id = 'Hangfire.Core'; Version = '1.8.25' },
-            @{ Id = 'Oracle.ManagedDataAccess.Core'; Version = '23.26.301' }
+            @{ Id = 'Dapper'; Version = $centralVersions['Dapper'] },
+            @{ Id = 'Hangfire.Core'; Version = $centralVersions['Hangfire.Core'] },
+            @{ Id = 'Oracle.ManagedDataAccess.Core'; Version = $centralVersions['Oracle.ManagedDataAccess.Core'] }
         )) {
             $actual = $dependencies | Where-Object id -EQ $expectedDependency.Id
             if ($actual.version -ne $expectedDependency.Version) {

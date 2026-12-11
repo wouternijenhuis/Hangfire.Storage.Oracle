@@ -4,7 +4,7 @@
 [![NuGet](https://img.shields.io/nuget/v/DevDad.Hangfire.Oracle.svg)](https://www.nuget.org/packages/DevDad.Hangfire.Oracle)
 [![License](https://img.shields.io/github/license/wouternijenhuis/Hangfire.Storage.Oracle)](LICENSE)
 
-Oracle Database storage for Hangfire. Version 1.0.4 is a backward-compatible stabilization release for .NET 8 and .NET 10. It preserves the `DevDad.Hangfire.Oracle` package ID and the `Hangfire.Oracle.Core` namespace and assembly.
+Oracle Database storage for Hangfire. Version 1.0.5 is a dependency and security maintenance release for .NET 8 and .NET 10. It preserves the `DevDad.Hangfire.Oracle` package ID and the `Hangfire.Oracle.Core` namespace and assembly.
 
 ## Requirements
 
@@ -16,11 +16,11 @@ Oracle Database storage for Hangfire. Version 1.0.4 is a backward-compatible sta
 ## Install
 
 ```xml
-<PackageReference Include="DevDad.Hangfire.Oracle" Version="1.0.4" />
+<PackageReference Include="DevDad.Hangfire.Oracle" Version="1.0.5" />
 ```
 
 ```powershell
-dotnet add package DevDad.Hangfire.Oracle --version 1.0.4
+dotnet add package DevDad.Hangfire.Oracle --version 1.0.5
 ```
 
 ## Configure

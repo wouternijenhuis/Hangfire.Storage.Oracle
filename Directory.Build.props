@@ -43,9 +43,9 @@
     <RepositoryUrl>https://github.com/wouternijenhuis/Hangfire.Storage.Oracle</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageReleaseNotes>See CHANGELOG.md and UPGRADE.md for the complete 1.0.4 release and migration notes.</PackageReleaseNotes>
-    <Version>1.0.4</Version>
-    <PackageVersion>1.0.4</PackageVersion>
+    <PackageReleaseNotes>See CHANGELOG.md and UPGRADE.md for the complete 1.0.5 release and migration notes.</PackageReleaseNotes>
+    <Version>1.0.5</Version>
+    <PackageVersion>1.0.5</PackageVersion>
   </PropertyGroup>
 
   <!-- Symbol package settings for debugging support -->

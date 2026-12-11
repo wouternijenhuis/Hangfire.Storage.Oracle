@@ -5,7 +5,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 if ($Tag -notmatch '^v(?<Version>\d+\.\d+\.\d+)$') {
-    throw "Release tag '$Tag' must be a stable semantic version such as v1.0.4."
+    throw "Release tag '$Tag' must be a stable semantic version such as v1.0.5."
 }
 
 [xml] $properties = Get-Content -Raw -LiteralPath 'Directory.Build.props'
