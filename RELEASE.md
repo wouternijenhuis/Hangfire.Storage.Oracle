@@ -15,7 +15,7 @@ The release workflow verifies that the tag and project package versions are iden
 
 ## Repository configuration
 
-- Secret `NUGET_API_KEY` must be an active NuGet.org API key scoped to `DevDad.Hangfire.Oracle`.
+- NuGet.org Trusted Publishing policy: owner `DevDad`, repository `wouternijenhuis/Hangfire.Storage.Oracle`, workflow `release.yml`, no environment. Repository variable `NUGET_USER` is the NuGet.org profile name (`DevDad`). No long-lived API key is stored.
 - GitHub Actions must be allowed to create releases with `contents: write` in the tag workflow.
 - Branch protection should require the CI workflow before merge.
 
