@@ -98,7 +98,7 @@ jobs:
           NUGET_API_KEY: ${{ steps.nuget_login.outputs.NUGET_API_KEY }}
         run: ./eng/Publish-NuGet.ps1 -ArtifactsPath artifacts/package -ApiKey $env:NUGET_API_KEY
       - name: Create GitHub release
-        uses: softprops/action-gh-release@c12583777ecdfd3be55c69cf75464299dc01057e # v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
         with:
           name: DevDad.Hangfire.Oracle 1.0.5
           body_path: release-notes/1.0.5.md
